@@ -165,7 +165,7 @@
         "prettier": "3.8.1",
         "supabase": "^2.75.5",
         "tailwindcss": "^3.4.17",
-        "typescript": "5.7.3"
+        "typescript": "6.0.2"
     },
     "overrides": {
         "@types/react": "19.1.3",
